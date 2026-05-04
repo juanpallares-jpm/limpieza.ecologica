@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcofrogPro – La revolución en limpieza profesional sin químicos</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #f0ede6;
+      font-family: 'DM Sans', sans-serif;
+      color: #1a2744;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+    }
+
+    /* ── HERO ─────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, #0d2554 0%, #1a3a7a 60%, #1e5a8e 100%);
+      padding: 56px 48px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; left: -40px;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.03);
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #7ec8e3;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 span { color: #7ec8e3; }
+    .hero-alert {
+      display: inline-block;
+      background: #c0392b;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border-radius: 4px;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 4px 16px rgba(192, 57, 43, 0.45);
+    }
+    .hero-sub {
+      color: rgba(255,255,255,0.75);
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 480px;
+      position: relative;
+      z-index: 1;
+      margin-bottom: 32px;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-tag {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(126,200,227,0.4);
+      color: #7ec8e3;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 4px;
+    }
+
+    /* ── INTRO ────────────────────────────────── */
+    .intro {
+      background: #f7f4ef;
+      padding: 40px 48px;
+      border-left: 4px solid #1a3a7a;
+    }
+    .intro p {
+      font-size: 16px;
+      line-height: 1.75;
+      color: #2c3e50;
+    }
+    .intro strong { color: #1a3a7a; }
+
+    /* ── SECTION TITLE ────────────────────────── */
+    .section { padding: 40px 48px; }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #0d2554;
+      margin-bottom: 8px;
+    }
+    .section-divider {
+      width: 40px; height: 3px;
+      background: #7ec8e3;
+      margin-bottom: 24px;
+    }
+
+    /* ── PROBLEMA ─────────────────────────────── */
+    .problema { background: #ffffff; }
+    .problem-grid {
+      display: table;
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0 12px;
+    }
+    .problem-row { display: table-row; }
+    .problem-cell {
+      display: table-cell;
+      width: 50%;
+      padding: 0 6px;
+      vertical-align: top;
+    }
+    .problem-card {
+      background: #f7f4ef;
+      border-left: 3px solid #1a3a7a;
+      padding: 18px 20px;
+      border-radius: 0 6px 6px 0;
+    }
+    .problem-card h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0d2554;
+      margin-bottom: 6px;
+    }
+    .problem-card p {
+      font-size: 13px;
+      color: #5a6a7e;
+      line-height: 1.55;
+    }
+
+    /* ── SOLUCION ─────────────────────────────── */
+    .solucion { background: #f7f4ef; }
+    .feature-list { list-style: none; }
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid #e8e3d8;
+    }
+    .feature-item:last-child { border-bottom: none; }
+    .feature-icon {
+      width: 42px; height: 42px;
+      background: #1a3a7a;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-size: 20px;
+    }
+    .feature-text h4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0d2554;
+      margin-bottom: 4px;
+    }
+    .feature-text p {
+      font-size: 13px;
+      color: #5a6a7e;
+      line-height: 1.55;
+    }
+
+    /* ── STATS ────────────────────────────────── */
+    .stats { background: #0d2554; padding: 40px 48px; }
+    .stats .section-title { color: #ffffff; }
+    .stats-grid {
+      display: table;
+      width: 100%;
+    }
+    .stats-row { display: table-row; }
+    .stat-cell {
+      display: table-cell;
+      width: 33.3%;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      font-weight: 900;
+      color: #7ec8e3;
+      line-height: 1;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .stat-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .stat-desc {
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.4;
+    }
+
+    /* ── SECTORES ─────────────────────────────── */
+    .sectores { background: #ffffff; }
+    .sector-highlight {
+      background: linear-gradient(135deg, #1a3a7a, #1e5a8e);
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    .sector-highlight h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .sector-highlight p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.6;
+    }
+    .sector-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .sector-chip {
+      background: #f0ede6;
+      border: 1px solid #d4cfc5;
+      color: #1a3a7a;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 20px;
+    }
+    .sector-chip.active {
+      background: #1a3a7a;
+      color: #ffffff;
+      border-color: #1a3a7a;
+    }
+
+    /* ── VALIDACION ───────────────────────────── */
+    .validacion { background: #f7f4ef; }
+    .cert-grid {
+      display: table;
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 10px 10px;
+    }
+    .cert-row { display: table-row; }
+    .cert-cell { display: table-cell; width: 50%; vertical-align: top; }
+    .cert-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 16px 18px;
+      border-top: 3px solid #7ec8e3;
+    }
+    .cert-card h4 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0d2554;
+      margin-bottom: 5px;
+    }
+    .cert-card p {
+      font-size: 12px;
+      color: #7a8a9a;
+      line-height: 1.5;
+    }
+
+    /* ── COMPARATIVA ──────────────────────────── */
+    .comparativa { background: #ffffff; }
+    .compare-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+    .compare-table th {
+      padding: 12px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: left;
+    }
+    .compare-table th:first-child { color: #1a3a7a; background: #f7f4ef; width: 35%; }
+    .compare-table th:nth-child(2) { background: #e8e3d8; color: #7a8a9a; text-align: center; }
+    .compare-table th:last-child { background: #1a3a7a; color: #ffffff; text-align: center; }
+    .compare-table td {
+      padding: 11px 16px;
+      font-size: 13px;
+      border-bottom: 1px solid #f0ede6;
+    }
+    .compare-table td:first-child { color: #2c3e50; font-weight: 500; }
+    .compare-table td:nth-child(2) { color: #e74c3c; text-align: center; background: #fdf9f9; }
+    .compare-table td:last-child { color: #27ae60; font-weight: 600; text-align: center; background: #f0faf4; }
+    .compare-table tr:last-child td { border-bottom: none; }
+
+    /* ── CTA ──────────────────────────────────── */
+    .cta-section {
+      background: linear-gradient(135deg, #0d2554 0%, #1a3a7a 100%);
+      padding: 52px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: 'O₃';
+      position: absolute;
+      top: -20px; right: 30px;
+      font-family: 'Playfair Display', serif;
+      font-size: 160px;
+      font-weight: 900;
+      color: rgba(255,255,255,0.03);
+      line-height: 1;
+    }
+    .cta-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #7ec8e3;
+      margin-bottom: 14px;
+    }
+    .cta-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+    .cta-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 36px;
+      line-height: 1.6;
+      max-width: 460px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #7ec8e3;
+      color: #0d2554;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 18px 48px;
+      border-radius: 4px;
+      text-decoration: none;
+      margin-bottom: 36px;
+    }
+    .cta-reassurance {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .reassure-item {
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .reassure-dot {
+      width: 6px; height: 6px;
+      background: #7ec8e3;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ── FOOTER ───────────────────────────────── */
+    .footer {
+      background: #1a2744;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 11px;
+      color: rgba(255,255,255,0.35);
+      line-height: 1.8;
+    }
+    .footer a { color: rgba(255,255,255,0.4); text-decoration: underline; }
+
+    /* ── RESPONSIVE ───────────────────────────── */
+    @media (max-width: 600px) {
+      .hero { padding: 36px 24px; }
+      .hero h1 { font-size: 28px; }
+      .intro, .section, .stats, .cta-section, .footer { padding-left: 24px; padding-right: 24px; }
+      .problem-cell, .cert-cell, .stat-cell { display: block; width: 100%; padding: 6px 0; }
+      .problem-grid, .cert-grid, .stats-grid { display: block; }
+      .compare-table th, .compare-table td { font-size: 12px; padding: 10px 10px; }
+      .cta-title { font-size: 22px; }
+      .cta-btn { padding: 16px 32px; font-size: 14px; }
+      .cta-reassurance { gap: 16px; }
+      .hero-tags { gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">🌿 Para empresas que cuidan el medioambiente</div>
+    <h1>Limpieza profesional<br><span>sin químicos.</span><br>Sin costes recurrentes.</h1>
+    <div class="hero-alert">
+      ⚠️&nbsp;&nbsp;CADA MES TIRAS DINERO SIN SABERLO
+    </div>
+    <p class="hero-sub">
+      Descubra cómo EcofrogPro está transformando la higiene y desinfección
+      en la empresa — usando únicamente agua y tecnología de ozono.
+    </p>
+    <div class="hero-tags">
+      <span class="hero-tag">⚡ Tecnología innovadora</span>
+      <span class="hero-tag">💰 Rentabilidad inmediata</span>
+      <span class="hero-tag">🌱 Beneficios reales</span>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="intro">
+    <p>
+      Estimado/a Profesional,<br><br>
+      Cada día su equipo limpia con productos que cuestan dinero, generan residuos tóxicos
+      que <strong>contaminan el planeta</strong>, suponen un <strong>riesgo para la salud de sus empleados</strong>
+      y <strong>vacían su bolsillo</strong> mes tras mes. Existe una alternativa
+      <strong>certificada, más eficaz y con un coste operativo casi nulo</strong>.
+      Permítanos presentarle <strong>EcofrogPro</strong>.
+    </p>
+  </div>
+
+  <!-- EL PROBLEMA -->
+  <div class="section problema">
+    <div class="section-title">El problema actual en su negocio</div>
+    <div class="section-divider"></div>
+    <div class="problem-grid">
+      <div class="problem-row">
+        <div class="problem-cell">
+          <div class="problem-card">
+            <h4>☠️ Químicos tóxicos</h4>
+            <p>Riesgo de irritación, alergias e inhalación para su equipo. Responsabilidad legal creciente.</p>
+          </div>
+        </div>
+        <div class="problem-cell">
+          <div class="problem-card">
+            <h4>💸 Costes recurrentes</h4>
+            <p>El gasto en productos de limpieza se repite mes a mes sin ofrecer una solución estructural.</p>
+          </div>
+        </div>
+      </div>
+      <div class="problem-row">
+        <div class="problem-cell">
+          <div class="problem-card">
+            <h4>📋 Normativas más exigentes</h4>
+            <p>El Reglamento europeo de Biocidas (BPR) y la normativa APPCC aprietan cada año.</p>
+          </div>
+        </div>
+        <div class="problem-cell">
+          <div class="problem-card">
+            <h4>📦 Stock y logística complejos</h4>
+            <p>Almacenar productos peligrosos implica espacio, protocolos y costes adicionales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LA SOLUCIÓN -->
+  <div class="section solucion">
+    <div class="section-title">La solución: EcofrogPro</div>
+    <div class="section-divider"></div>
+    <p style="font-size:14px; color:#5a6a7e; margin-bottom:24px; line-height:1.7;">
+      EcofrogPro convierte el agua corriente en un potente desinfectante natural a base de ozono.
+      <strong style="color:#1a3a7a;">Una sola máquina sustituye toda su gama de productos químicos.</strong>
+    </p>
+    <ul class="feature-list">
+      <li class="feature-item">
+        <div class="feature-icon">🦠</div>
+        <div class="feature-text">
+          <h4>Limpia y desinfecta</h4>
+          <p>Elimina el 99,9% de bacterias, virus y hongos sobre cualquier superficie de contacto con agua ozonizada.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <div class="feature-icon">🍳</div>
+        <div class="feature-text">
+          <h4>Desengrasa en profundidad</h4>
+          <p>Actúa sobre grasas y biofilm en cocinas industriales, equipos de hostelería y maquinaria alimentaria.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <div class="feature-icon">💨</div>
+        <div class="feature-text">
+          <h4>Elimina olores orgánicos</h4>
+          <p>Neutraliza olores en vestuarios, cocinas y espacios sanitarios destruyendo la fuente, sin enmascarar.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-text">
+          <h4>Sin químicos, sin residuos, sin plásticos</h4>
+          <p>Solo agua y tecnología. Se descompone en oxígeno puro sin dejar rastros ni impacto ambiental.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="section-title" style="color:#fff; margin-bottom:6px;">Resultados medibles desde el día 1</div>
+    <div class="section-divider" style="background:#7ec8e3; margin-bottom:28px;"></div>
+    <div class="stats-grid">
+      <div class="stats-row">
+        <div class="stat-cell">
+          <span class="stat-number">99,9%</span>
+          <span class="stat-label">Desinfección</span>
+          <span class="stat-desc">Eliminación certificada de patógenos</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-number">85%</span>
+          <span class="stat-label">Ahorro</span>
+          <span class="stat-desc">Reducción en gasto de químicos desde el primer mes</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-number">0%</span>
+          <span class="stat-label">Residuos tóxicos</span>
+          <span class="stat-desc">Sin vertidos, sin plásticos, sin impacto negativo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPARATIVA -->
+  <div class="section comparativa">
+    <div class="section-title">Limpieza tradicional vs. EcofrogPro</div>
+    <div class="section-divider"></div>
+    <table class="compare-table">
+      <tr>
+        <th>Criterio</th>
+        <th>Tradicional</th>
+        <th>EcofrogPro</th>
+      </tr>
+      <tr>
+        <td>Composición</td>
+        <td>Químicos tóxicos</td>
+        <td>Agua ozonizada</td>
+      </tr>
+      <tr>
+        <td>Coste recurrente</td>
+        <td>Elevado y constante</td>
+        <td>Casi nulo</td>
+      </tr>
+      <tr>
+        <td>Seguridad personas</td>
+        <td>Riesgo irritación</td>
+        <td>100% inocuo</td>
+      </tr>
+      <tr>
+        <td>Normativa</td>
+        <td>Cada vez más restrictivo</td>
+        <td>Cumple BPR europeo</td>
+      </tr>
+      <tr>
+        <td>Residuos</td>
+        <td>Envases plásticos</td>
+        <td>Solo oxígeno</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- VALIDACIÓN -->
+  <div class="section validacion">
+    <div class="section-title">Validación científica y legal</div>
+    <div class="section-divider"></div>
+    <div class="cert-grid">
+      <div class="cert-row">
+        <div class="cert-cell">
+          <div class="cert-card">
+            <h4>✅ Normativa Europea BPR</h4>
+            <p>Conforme al Reglamento de Biocidas europeo. Biocida tipo PT02, PT04, PT05 y PT011 fabricado in situ.</p>
+          </div>
+        </div>
+        <div class="cert-cell">
+          <div class="cert-card">
+            <h4>🏥 Ministerio de Sanidad</h4>
+            <p>Producto notificado el 29 de mayo de 2020. Todos los trámites regulatorios completados.</p>
+          </div>
+        </div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-cell">
+          <div class="cert-card">
+            <h4>🔬 Certificaciones UNE</h4>
+            <p>UNE 13697:2015 (bactericida/fungicida) y UNE 14476:2014 +A1 (virucida) en laboratorios ENAC.</p>
+          </div>
+        </div>
+        <div class="cert-cell">
+          <div class="cert-card">
+            <h4>🌍 EUOTA</h4>
+            <p>Miembros de la Organización Europea de fabricantes y comercializadoras de Ozono.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <p class="cta-eyebrow">Próximo paso</p>
+    <h2 class="cta-title">¿Listo para eliminar los químicos<br>de su establecimiento?</h2>
+    <p class="cta-sub">
+      Le ofrecemos una demostración en su propio negocio o empresa sin compromiso,
+      tan sólo para que observe como funciona y nos aporte su opinión.
+    </p>
+
+    <!-- ✅ BOTÓN CTA — enlaza a la página del formulario -->
+    <a href="https://ecofrogpro.notion.site/35225b3d079d807b914cdc2b8cb464d9?pvs=105" class="cta-btn">
+      🙋 QUIERO INFORMACIÓN
+    </a>
+
+    <div class="cta-reassurance">
+      <span class="reassure-item"><span class="reassure-dot"></span>Sin compromiso de compra</span>
+      <span class="reassure-item"><span class="reassure-dot"></span>Respuesta en menos de 24h</span>
+      <span class="reassure-item"><span class="reassure-dot"></span>Demostración 100% GRATUITA</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>
+      © 2026 EcofrogPro · Grupo Siglhogar<br>
+      Ha recibido este email porque es contacto de nuestro equipo comercial.<br>
+      <a href="#" onclick="document.getElementById('privacyModal').style.display='flex'; return false;">Política de privacidad</a>
+    </p>
+  </div>
+
+</div>
+
+<!-- ── MODAL POLÍTICA DE PRIVACIDAD ─────────────────────────────── -->
+<div id="privacyModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(13,37,84,0.7); z-index:9999; align-items:center; justify-content:center; padding:20px;">
+  <div style="background:#ffffff; border-radius:16px; max-width:720px; width:100%; max-height:90vh; overflow-y:auto; box-shadow:0 32px 80px rgba(0,0,0,0.3); font-family:'DM Sans',sans-serif;">
+
+    <!-- Modal Header -->
+    <div style="background:linear-gradient(135deg,#0d2554,#1a3a7a); padding:32px 40px 28px; border-radius:16px 16px 0 0; position:sticky; top:0; z-index:1;">
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <div>
+          <div style="display:inline-block; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:#7ec8e3; font-size:10px; font-weight:600; letter-spacing:2px; text-transform:uppercase; padding:4px 12px; border-radius:20px; margin-bottom:10px;">📋 Información Legal</div>
+          <h2 style="font-family:'Playfair Display',serif; font-size:22px; font-weight:900; color:#ffffff; margin:0;">Política de Privacidad</h2>
+          <p style="font-size:12px; color:rgba(255,255,255,0.55); margin-top:4px;">EcofrogPro · Grupo Siglhogar — Enero 2026</p>
+        </div>
+        <button onclick="document.getElementById('privacyModal').style.display='none'" style="background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.2); color:#ffffff; width:36px; height:36px; border-radius:50%; font-size:18px; cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0; line-height:1;">✕</button>
+      </div>
+    </div>
+
+    <!-- Modal Body -->
+    <div style="padding:32px 40px 40px;">
+
+      <!-- Sección helper -->
+      <style>
+        .ps { background:#ffffff; border-radius:10px; padding:24px 28px; margin-bottom:16px; border:1px solid #eee8de; }
+        .ps-title { font-family:'Playfair Display',serif; font-size:16px; font-weight:700; color:#0d2554; display:flex; align-items:center; gap:10px; margin-bottom:4px; }
+        .ps-num { width:26px; height:26px; background:#1a3a7a; color:#fff; border-radius:50%; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-family:'DM Sans',sans-serif; }
+        .ps-div { width:32px; height:3px; background:#7ec8e3; margin:6px 0 14px 36px; }
+        .ps p { font-size:13px; line-height:1.8; color:#3a4a5e; margin-bottom:10px; }
+        .ps p:last-child { margin-bottom:0; }
+        .ps ul { list-style:none; margin:8px 0 10px; }
+        .ps ul li { font-size:13px; line-height:1.75; color:#3a4a5e; padding:3px 0 3px 20px; position:relative; }
+        .ps ul li::before { content:'→'; position:absolute; left:0; color:#7ec8e3; font-weight:700; }
+        .ps strong { color:#1a3a7a; }
+        .ps .hbox { background:#f0f5ff; border-left:4px solid #1a3a7a; border-radius:0 8px 8px 0; padding:14px 18px; margin:12px 0; }
+        .ps .hbox p { font-size:12px; margin-bottom:0; }
+        .cbox { background:linear-gradient(135deg,#0d2554,#1a3a7a); border-radius:10px; padding:24px 28px; margin-top:8px; }
+        .cbox p { color:rgba(255,255,255,0.8); font-size:13px; line-height:1.75; margin-bottom:6px; }
+        .cbox p:last-child { margin-bottom:0; }
+        .cbox strong { color:#7ec8e3; }
+      </style>
+
+      <!-- 1 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">1</span> Responsable del tratamiento</div>
+        <div class="ps-div"></div>
+        <p>En cumplimiento del <strong>Reglamento (UE) 2016/679 (RGPD)</strong> y la <strong>Ley Orgánica 3/2018 (LOPDGDD)</strong>, le informamos que el responsable del tratamiento es:</p>
+        <div class="hbox">
+          <p><strong>Razón social:</strong> Grupo Siglhogar<br>
+          <strong>Marca comercial:</strong> EcofrogPro<br>
+          <strong>Actividad:</strong> Distribución y comercialización de sistemas de limpieza profesional<br>
+          <strong>Contacto:</strong> <a href="mailto:info@gruposh.es" style="color:#1a3a7a;">info@gruposh.es</a></p>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">2</span> Datos que recopilamos</div>
+        <div class="ps-div"></div>
+        <p>A través de nuestro formulario de contacto recopilamos únicamente los datos necesarios para atender su solicitud:</p>
+        <ul>
+          <li>Nombre y apellidos</li>
+          <li>Dirección de correo electrónico</li>
+          <li>Número de teléfono</li>
+          <li>Nombre de la empresa u organización</li>
+          <li>Sector de actividad</li>
+        </ul>
+        <p>No recopilamos datos especialmente protegidos ni datos de menores de 14 años.</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">3</span> Finalidad del tratamiento</div>
+        <div class="ps-div"></div>
+        <p>Sus datos serán utilizados exclusivamente para:</p>
+        <ul>
+          <li>Atender su solicitud de información sobre EcofrogPro</li>
+          <li>Contactarle para concertar una demostración gratuita</li>
+          <li>Enviarle información comercial relacionada con nuestros productos</li>
+          <li>Gestionar la relación comercial en caso de convertirse en cliente</li>
+        </ul>
+        <p><strong>No cedemos sus datos a terceros</strong> salvo obligación legal o proveedores bajo contrato de confidencialidad.</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">4</span> Base legal del tratamiento</div>
+        <div class="ps-div"></div>
+        <ul>
+          <li><strong>Su consentimiento expreso</strong> al cumplimentar el formulario (Art. 6.1.a RGPD)</li>
+          <li><strong>Interés legítimo</strong> en el desarrollo de nuestra actividad comercial (Art. 6.1.f RGPD)</li>
+          <li><strong>Ejecución de un contrato</strong> cuando existe relación comercial (Art. 6.1.b RGPD)</li>
+        </ul>
+      </div>
+
+      <!-- 5 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">5</span> Plazo de conservación</div>
+        <div class="ps-div"></div>
+        <p>Sus datos se conservarán durante el tiempo necesario para atender su solicitud y, posteriormente, durante los plazos legales establecidos. En caso de relación comercial, <strong>5 años</strong> desde la última transacción conforme a la legislación mercantil y fiscal vigente.</p>
+      </div>
+
+      <!-- 6 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">6</span> Sus derechos</div>
+        <div class="ps-div"></div>
+        <p>Como titular de los datos tiene derecho a:</p>
+        <ul>
+          <li><strong>Acceso:</strong> conocer qué datos suyos tratamos</li>
+          <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos</li>
+          <li><strong>Supresión:</strong> solicitar la eliminación de sus datos</li>
+          <li><strong>Oposición:</strong> oponerse al tratamiento</li>
+          <li><strong>Limitación:</strong> solicitar la restricción del tratamiento</li>
+          <li><strong>Portabilidad:</strong> recibir sus datos en formato estructurado</li>
+          <li><strong>Retirar el consentimiento</strong> en cualquier momento sin efecto retroactivo</li>
+        </ul>
+        <p>También puede reclamar ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> en <a href="https://www.aepd.es" target="_blank" style="color:#1a3a7a;">www.aepd.es</a>.</p>
+      </div>
+
+      <!-- 7 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">7</span> Cómo ejercer sus derechos</div>
+        <div class="ps-div"></div>
+        <p>Para ejercer cualquiera de sus derechos contáctenos en:</p>
+        <div class="cbox">
+          <p>📧 <strong>Email:</strong> info@gruposh.es</p>
+          <p>📋 <strong>Asunto:</strong> Ejercicio de derechos RGPD</p>
+          <p style="font-size:11px; margin-top:6px;">Le responderemos en un plazo máximo de <strong>30 días</strong> desde la recepción de su solicitud conforme al Art. 12 del RGPD.</p>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="ps">
+        <div class="ps-title"><span class="ps-num">8</span> Seguridad de los datos</div>
+        <div class="ps-div"></div>
+        <p>Hemos adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad de sus datos personales y evitar su alteración, pérdida o acceso no autorizado. Los datos recogidos se almacenan en plataformas con cifrado en tránsito (HTTPS/TLS).</p>
+      </div>
+
+      <p style="text-align:center; font-size:11px; color:#9aa5b4; margin-top:24px;">Esta política puede actualizarse para adaptarse a cambios legislativos o de negocio.</p>
+
+      <button onclick="document.getElementById('privacyModal').style.display='none'" style="display:block; margin:24px auto 0; background:linear-gradient(135deg,#0d2554,#1a3a7a); color:#fff; border:none; border-radius:8px; padding:14px 40px; font-family:'DM Sans',sans-serif; font-size:13px; font-weight:700; letter-spacing:1px; text-transform:uppercase; cursor:pointer;">← Volver al inicio</button>
+
+    </div>
+  </div>
+</div>
+
+<!-- Cerrar modal al hacer clic fuera -->
+<script>
+  document.getElementById('privacyModal').addEventListener('click', function(e) {
+    if (e.target === this) this.style.display = 'none';
+  });
+</script>
+
+</body>
+</html>
